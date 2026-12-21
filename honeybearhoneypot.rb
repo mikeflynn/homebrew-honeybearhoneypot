@@ -5,21 +5,21 @@
 class Honeybearhoneypot < Formula
   desc "Whimsical SSH honeypot with a Fyne GUI"
   homepage "https://honeybear.hydrox.fun"
-  version "1.9.3"
+  version "2.0.0"
   license "GPL-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v1.9.3/honeybearhoneypot_darwin_amd64.tar.gz"
-      sha256 "62261395147cbc6b772f60a7e25174dc2d997322232a6d482745cda65f6802aa"
+      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v2.0.0/honeybearhoneypot_darwin_amd64.tar.gz"
+      sha256 "95627ddd1f4a59736ca89979a56825da2b889dbe61a970478a3be9afb3089171"
 
       define_method(:install) do
         bin.install "honeybearhoneypot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v1.9.3/honeybearhoneypot_darwin_arm64.tar.gz"
-      sha256 "e65a2c953ebb97f3bd07edf10325a1e4db505a0c3645ceac656087633ff553b6"
+      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v2.0.0/honeybearhoneypot_darwin_arm64.tar.gz"
+      sha256 "692199014787cd2cad19e5376a484a8804dae07ddf61007386d4c404ce614b90"
 
       define_method(:install) do
         bin.install "honeybearhoneypot"
@@ -29,15 +29,15 @@ class Honeybearhoneypot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v1.9.3/honeybearhoneypot_linux_amd64.tar.gz"
-      sha256 "3657d791f03aea793567ffe073d0c977fa2048b7ed65db594dec36b526712c6b"
+      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v2.0.0/honeybearhoneypot_linux_amd64.tar.gz"
+      sha256 "f92e28ad2f63dc2ca02c2da3ad3706186cad6e7db0be646d8124d9e1c8a4b67e"
       define_method(:install) do
         bin.install "honeybearhoneypot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v1.9.3/honeybearhoneypot_linux_arm64.tar.gz"
-      sha256 "3b6ae78befb31c6f8ac88ae5b038b4286abf9d994d05f72b957bfa02c57cdbd3"
+      url "https://github.com/mikeflynn/honeybearhoneypot/releases/download/v2.0.0/honeybearhoneypot_linux_arm64.tar.gz"
+      sha256 "06c2af71346fc4fadd39a1d656d7cb6c11e997ea7c8a48764b226bdfe6eb831e"
       define_method(:install) do
         bin.install "honeybearhoneypot"
       end
